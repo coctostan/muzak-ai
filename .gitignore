@@ -1,0 +1,11 @@
+.ha_venv/
+.sync_venv/
+__pycache__/
+*.pyc
+config.yaml
+client_secret.json
+.google_token.json
+.tidal_session.json
+ha_config/
+ha_stdout.log
+ha_stderr.log

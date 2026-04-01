@@ -1,0 +1,37 @@
+# ===========================================
+# Muzak AI - Configuration
+# ===========================================
+# Copy to config.yaml and fill in your values.
+
+# Tidal - OAuth login (opens browser on first run, cached after)
+tidal:
+  quality: "LOSSLESS"  # HI_RES_LOSSLESS, HI_RES, LOSSLESS, HIGH, LOW
+
+# Google Sheets
+google_sheets:
+  # OAuth login - opens browser on first run, token cached after
+  # Download client_secret.json from Google Cloud Console (OAuth 2.0 Desktop app)
+  # The sheet ID from: https://docs.google.com/spreadsheets/d/THIS_PART/edit
+  sheet_id: "14FRngSFncuYAhhBdvjywwD_nEnbJ9ZZS"
+  worksheet: "Sheet1"
+  artist_column: "Artist"
+  album_column: "Album"
+  # Optional: sort by this column instead of sheet order
+  rank_column: "Rank"
+
+# Home Assistant
+home_assistant:
+  # HA URL (default for local install)
+  url: "http://localhost:8123"
+  # Long-lived access token (create in HA: Profile → Security → Long-Lived Access Tokens)
+  token: "your-ha-token-here"
+
+  # Entity IDs for your devices (find these in HA → Settings → Devices)
+  # Sonos group coordinator entity
+  sonos_entity: "media_player.living_room"  # example
+  # Cambridge Audio CXN v2 entity
+  cambridge_entity: "media_player.cxn_v2"  # example
+
+# Playback
+playback:
+  shuffle_albums: false

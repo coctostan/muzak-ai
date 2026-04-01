@@ -1,0 +1,36 @@
+# Home Assistant Configuration for Muzak AI
+# Most integrations are added via the UI (Settings → Devices → Add Integration)
+
+homeassistant:
+  name: Muzak AI
+  unit_system: imperial
+  time_zone: America/New_York
+
+# Web UI
+http:
+  server_port: 8123
+
+# Enable the frontend
+frontend:
+
+# Enable config UI
+config:
+
+# REST API (used by sync_playlist.py)
+api:
+
+# Media source support
+media_source:
+
+# Sonos is auto-discovered, but you can also add manually:
+# sonos:
+#   media_player:
+#     hosts:
+#       - 192.168.1.100
+
+# Cambridge Audio: add via UI
+# Settings → Devices → Add Integration → Cambridge Audio
+# Enter the CXN v2 IP address
+
+# Scripts for playlist control
+script: !include scripts.yaml

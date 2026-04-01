@@ -1,0 +1,8 @@
+# HA Core (installed separately via setup.sh)
+# These are for the playlist sync script only
+tidalapi>=0.7
+gspread>=6.0
+google-auth>=2.0
+google-auth-oauthlib>=1.0
+pyyaml>=6.0
+requests>=2.31

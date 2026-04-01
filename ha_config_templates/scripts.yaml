@@ -1,0 +1,28 @@
+# HA Scripts for Muzak AI
+# These are called by sync_playlist.py via the REST API
+
+stop_all_music:
+  alias: "Stop All Music"
+  description: "Stop playback on all Muzak devices"
+  sequence:
+    - action: media_player.media_stop
+      target:
+        entity_id: all
+  mode: single
+
+sonos_join_group:
+  alias: "Group All Sonos Speakers"
+  description: "Join all Sonos speakers to the coordinator"
+  fields:
+    coordinator:
+      description: "Entity ID of the group coordinator"
+      example: "media_player.living_room"
+    members:
+      description: "Comma-separated entity IDs to join"
+      example: "media_player.kitchen,media_player.bedroom"
+  sequence:
+    - action: sonos.join
+      data:
+        master: "{{ coordinator }}"
+        entity_id: "{{ members.split(',') }}"
+  mode: single
