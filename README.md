@@ -7,9 +7,8 @@ Play your album list from a Google Sheet on all your speakers — Sonos group + 
 ## What you need before starting
 
 - A Mac (this runs on your Mac in the background)
-- Python 3.12+ (`python3 --version` to check — if not, install from [python.org](https://www.python.org/downloads/))
-- [Homebrew](https://brew.sh) installed (open Terminal and run `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"` if you don't have it)
 - A Tidal account
+- (Homebrew, Python, and ffmpeg are installed automatically by setup.sh if missing)
 - Your Sonos speakers and CXN v2 on the same WiFi network as your Mac
 - The Google Sheet with your album list (Rank / Artist / Album / Year columns)
 
